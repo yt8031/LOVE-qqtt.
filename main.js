@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>QQTT.LOVING · 我们的记忆</title>
+<title>QQTT.LOVING </title>
 <style>
 :root{
   --bg:#e9f3fb;
