@@ -1,1 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Petar Isakovic</title>
+<meta property="og:title" content="Petar Isakovic">
+<meta name="theme-color" content="#f1ece1">
+<link rel="icon" type="image/png" href="favicon.png?v=1">
+<link rel="apple-touch-icon" href="favicon.png?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=17">
+</head>
+<body>
 
+<canvas id="gl" aria-label="Interactive 3D handheld console showing Petar Isakovic's portfolio"></canvas>
+
+<header class="hud top">
+  <h1 class="sr">Petar Isakovic</h1>
+  <nav>
+    <a href="https://www.linkedin.com/in/petar-isakovic" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/PetarIsakovic" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://x.com/PetarIsakovic06" target="_blank" rel="noopener">X</a>
+    <a href="https://devpost.com/PetarIsakovic" target="_blank" rel="noopener">Devpost</a>
+  </nav>
+</header>
+<button class="scrollcue" type="button" aria-label="Open the console"><span class="cue-mouse" aria-hidden="true"><b></b></span><span class="cue-d">Scroll or click to open</span><span class="cue-m">Swipe up or tap to open</span></button>
+
+<div class="loading" id="loading" role="status"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="lid" x="9" y="3" width="46" height="27" rx="6"/><rect class="scr" x="15" y="8" width="34" height="17" rx="2.5"/><rect class="hng" x="11" y="29" width="42" height="5" rx="2.5"/><rect class="base" x="9" y="33" width="46" height="28" rx="6"/><rect class="scr" x="23" y="38" width="18" height="14" rx="2.5"/></svg><span>Loading</span></div>
+<div class="track" aria-hidden="true"><i></i><i></i></div>
+
+<!-- shown only if WebGL is unavailable -->
+<main class="fallback" id="fallback" hidden>
+  <h2>Petar Isakovic</h2>
+  <p>Software Engineering student at the University of Waterloo and software engineering intern at StackAdapt. 4× hackathon winner, co-founder of GooseHacks, and shipped features to a mobile game with 15M+ downloads.</p>
+  <p>This page is normally an interactive 3D handheld, which needs WebGL. The links above have everything else.</p>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.11.6/JsBarcode.all.min.js"></script>
+<script src="stickers.js?v=17"></script>
+<script src="games.js?v=17"></script>
+<script src="main.js?v=17"></script>
+</body>
+</html>
